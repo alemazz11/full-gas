@@ -233,7 +233,6 @@ def run(playwright: Playwright, brand, brand_cars):
             time.sleep(5)
             break
         finally:
-            print("amo la figa")
             browser.close()
             if current_page is not None:
                 wait_time = random.randint(55, 70)
